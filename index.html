@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Day the Banks Closed · Bank runs in the Great Depression</title>
+<meta name="description" content="Take a place in a bank line in 1933. Test a bank run, read the law and hear Roosevelt's original broadcast. An interactive history for first-time savers.">
+<link rel="stylesheet" href="style.css">
+<script defer src="speech.js"></script><script defer src="model.js"></script><script defer src="main.js"></script>
+</head>
+<body>
+<svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="bank" viewBox="0 0 64 54"><g fill="none" stroke="currentColor" stroke-width="2"><path d="M3 16 32 2l29 14v2H3zM13 15l19-9 19 9zM6 21h52M6 45h52M4 49h56M1 53h62"/><path id="pillar" d="M8 23h8m-7 1v16m5-16v16m-6 2h8"/><use href="#pillar" x="10"/><use href="#pillar" x="20"/><use href="#pillar" x="30"/><use href="#pillar" x="40"/></g></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M2 12h19m-7-7 7 7-7 7"/></symbol>
+<symbol id="headset" viewBox="0 0 24 24"><path d="M3 16v-4a9 9 0 0 1 18 0v4M6 13H3v7h4v-7zM18 13h3v7h-4v-7z"/></symbol>
+<symbol id="book" viewBox="0 0 24 24"><path d="M12 7Q6 4 2 5v14q5-1 10 1 5-2 10-1V5q-5-1-10 2v13"/></symbol>
+<symbol id="time" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+</defs></svg>
+<a class="skip" href="#choice">Skip to the first decision</a>
+<header><div class="wrap mast"><a class="brand" href="#home"><svg aria-hidden="true"><use href="#bank"/></svg>The Day the Banks Closed</a>
+<nav aria-label="Main"><div><button id="menu" aria-expanded="false" aria-controls="contents">Chapters <svg class="i"><use href="#down"/></svg></button><div id="contents" hidden></div></div><a href="#radio"><svg class="i"><use href="#headset"/></svg>Listen</a><button data-src aria-haspopup="dialog" class="archiveLink"><svg class="i"><use href="#book"/></svg> Sources</button></nav></div><div id="progress"></div></header>
+<main>
+<section id="home" class="wrap">
+<div class="cover">
+<div class="intro">
+<div class="eyebrow">An interactive history &nbsp; / &nbsp; 1929–1934</div>
+<h1>Would You<br><em>Withdraw?</em></h1>
+<p>You have $500 in the bank. A line is forming outside. Step into the Great Depression and see how a rush to protect savings could bring a bank to its knees.</p>
+<div class="flex"><a class="btn" href="#choice">Begin the story <svg class="i"><use href="#arrow"/></svg></a><span class="duration"><svg class="i"><use href="#time"/></svg> 10 min</span></div>
+</div>
+<figure class="art"><div class="mount"><img src="assets/union.jpg" alt="Depositors crowd the street outside American Union Bank in New York City.">
+<figcaption>American Union Bank, New York &nbsp; · &nbsp; April 26, 1932</figcaption></div>
+<div class="pass" aria-hidden="true"><div><small>★ &nbsp; COMMUNITY BANK &nbsp; ★</small><svg><use href="#bank"/></svg><b>Savings Passbook</b><span>No. 03193 &nbsp; · &nbsp; $500.00</span></div></div>
+<svg class="stamp" viewBox="0 0 144 144" aria-hidden="true"><defs><path id="ring" d="M18,72a54,54 0 1,1 108,0a54,54 0 1,1 -108,0"/></defs><circle cx="72" cy="72" r="68"/><circle cx="72" cy="72" r="64"/><circle cx="72" cy="72" r="45"/><path d="M28 55h88M28 88h88"/><text><textPath href="#ring" textLength="337">UNITED STATES ★ UNITED STATES ★ </textPath></text><text x="72" y="79" text-anchor="middle" class="date">APR 1932</text><text x="72" y="48" text-anchor="middle">★</text><text x="72" y="109" text-anchor="middle">★</text></svg>
+</figure></div>
+<div class="strip" id="strip"></div>
+</section>
+<noscript>Please enable JavaScript for the bank experiment, transcript and source archive.</noscript>
+<section id="choice"><div class="wrap split">
+<div><div class="eyebrow">01 &nbsp; / &nbsp; The decision</div><h2>A line around <br>the block</h2>
+<p class="lead">Friday, March 3, 1933. A neighbor says the bank across town has shut its doors. You can’t tell if yours is in trouble.</p>
+<p>You have $20 at home. Rent is due on Monday. There’s no federal insurance for your $500 deposit. If you join the line, so might the next person who sees you.</p><p><b>How could protecting your own savings put everyone else’s at risk?</b></p>
+<p class="note">Reconstructed scene · The bank, household and rumor are fictional. The federal insurance dates are historical.</p><div data-pick="0"></div></div>
+<div class="paper slip"><div class="row label"><span>Community Bank</span><span>No. 03193</span></div><div class="balance row"><small>Balance</small><strong>$500.00</strong></div>
+<h3>What would you do?</h3><div id="first" class="options"></div><p id="answer" class="result" aria-live="polite">Choose an action. You’ll see the effect at the teller’s window in Chapter 3.</p>
+</div></div></section>
+<section id="vault"><div class="wrap"><div class="eyebrow">02 &nbsp; / &nbsp; The balance sheet</div><h2>Where is your money?</h2><p class="lead">Two hundred people have each put in $500. The bank’s owners add $10,000 of their own. Where did that $110,000 go?</p>
+<div class="split boards"><div class="ledger">
+<div class="row label"><span>Assets · What the bank holds</span><span>$110,000</span></div>
+<div class="stack"><i></i><i></i><i></i></div>
+<div id="assets" aria-label="Explore the assets"></div><p id="explain" aria-live="polite"></p><div data-pick="1"></div></div>
+<div><h3>How many can cash out?</h3><p>Move the slider. Assume each customer wants all $500 and the teller can only use cash on hand.</p>
+<label class="row" for="ask">People withdrawing <output id="people"></output></label>
+<input type="range" id="ask" min="0" max="200" value="45">
+<div class="row scale"><span>0</span><button id="limit">Try 40 people</button><span>200</span></div>
+<p class="result" id="gap" aria-live="polite"></p><p>Being able to pay today is called <b>liquidity</b>. Having enough value to cover all debts is called <b>solvency</b>. A bank can have one without the other.</p>
+</div></div></div></section>
+<section id="run" class="dark"><div class="wrap"><div class="row"><div class="eyebrow">03 &nbsp; / &nbsp; The experiment</div><button data-help class="under">How the model works</button></div>
+<h2>The anatomy of a bank run</h2><p class="lead">When many people rush to take money out of a bank at once, it’s called a <b>run</b>. Watch six half-hour rounds. Try a nearby failure, then replay the same morning with emergency credit. Can everyone get paid?</p>
+<div id="modes" class="flex"></div><p id="desc" aria-live="polite"></p>
+<div class="seat"><label for="seat">Your move</label><select id="seat"><option value="-1">Observe the line</option><option value="0">Ask for $500 at 9 AM</option><option value="1">Ask for $250 at 9 AM</option><option value="2">Leave it all</option><option value="3">Wait until 11 AM, then ask for $500</option></select><span>Test a different move here. Your first choice stays on record.</span></div>
+<div class="sim">
+<div class="window"><div class="row label"><span id="clock"></span><span id="round"></span></div><div id="scene"></div>
+<div class="row legend"><span>New arrivals · Gold = you</span><span class="rust">Red = waiting</span></div></div>
+<div class="counter"><div class="row label"><span>Cash on hand</span><span id="condition"></span></div>
+<strong id="cash"></strong><div class="meter"><i></i></div><div class="row"><span>Total paid</span><b id="paid"></b></div><div class="row"><span>Still owed in line</span><b id="waiting"></b></div><div class="row"><span>Emergency debt</span><b id="owed"></b></div>
+</div></div><div class="toolbar flex"><button class="btn" id="go">▶ Run morning</button><button id="step">Next round →</button><button id="reset">↺ Reset run</button><span id="personal"></span></div>
+<p id="insight" aria-live="polite"></p><div id="compare"></div><div data-pick="2"></div>
+</div></section>
+<section id="record"><div class="wrap"><div class="eyebrow">04 &nbsp; / &nbsp; The historical record</div><h2>How far did it spread?</h2>
+<p class="lead">From 1930 through 1933 the Federal Reserve counted <b>9,096 bank suspensions</b>. Select a year to trace the crisis from Wall Street to local bank counters.</p>
+<div class="split boards">
+<div><div class="label">U.S. bank suspensions · annual count</div><div id="chart"></div>
+<p class="note">A suspension could be temporary or permanent. Banks closed only for a special holiday are excluded, as are mutual savings banks. The count includes banks still unlicensed on June 30, 1933. A run is a rush to withdraw. It needn’t end in closure.</p>
+<div data-pick="3"></div></div>
+<div id="event" aria-live="polite"></div></div>
+<div class="debate"><h3>Would these banks have failed anyway?</h3><div class="split"><p><b>Look at the loans.</b> Charles Calomiris and Joseph Mason found that weak finances explained much of the pattern of failures before 1933. A farmer who couldn’t sell a crop at a good price might struggle to repay a loan. The bank then had less to give back.</p>
+<p><b>Look at the links.</b> Gary Richardson found that runs and ties between banks spread the early panics. Banks kept funds with one another. When one closed, others could lose access to their cash. A bank could run short even if its own borrowers paid on time.</p></div>
+<p>The national totals alone can’t tell us why a particular bank closed. To see how the two problems could feed each other, take the manager’s seat.</p>
+<button class="under" data-refs>Compare the research</button></div></div></section>
+<section id="manager"><div class="wrap"><div class="eyebrow">05 &nbsp; / &nbsp; The manager’s desk</div><h2>Behind the counter</h2><p class="lead">A fresh case at the same fictional bank. You’ve already paid out $10,000. Another $20,000 in requests arrives, and you have only $10,000 in cash.</p>
+<div class="split boards"><div><h3>How will you cover the gap?</h3>
+<div class="options" id="actions"></div><label class="row" for="price">Offer per $1 of securities <output id="quote"></output></label><input type="range" min="25" max="100" step="5" id="price" value="80"><div class="row scale"><span>25¢ · deep discount</span><span>$1 · full value</span></div>
+<p class="note">Moving the slider selects the sale option. Unsold assets keep their book value. Assume a lender is available for the borrowing option.</p></div>
+<div class="paper statement"><div class="row label"><span>Community Bank</span><span>Balance sheet</span></div><table><thead><tr><th>In dollars</th><th>Before</th><th>After</th></tr></thead><tbody id="accounts"></tbody></table>
+<p class="result" id="effect" aria-live="polite"></p></div></div>
+<aside class="debate memory"><div class="eyebrow">Oral history &nbsp; / &nbsp; Nebraska</div><h3>Two families, two sides of the counter</h3>
+<div class="split"><p><b>A depositor’s family.</b> Birdie Farr remembered her father-in-law Jack losing his savings in Grand Island. She recalled his response in a few words. <q>Standing there crying isn’t going to help.</q></p><p><b>A bank owner’s family.</b> Louise Dougherty remembered her father selling ranches to reopen a bank. She thought it stayed open for another two or three years before it failed again.</p></div>
+<p>Jack needed access to his savings. Louise’s father could put more of his own wealth at risk to keep lending. Their memories show what a single entry in the suspension count could mean for different families.</p><p class="note">Recollections collected by Wessels Living History Farm </p><div data-pick="4"></div></aside>
+</div></section>
+<section id="holiday"><div class="wrap"><div class="eyebrow">06 &nbsp; / &nbsp; Washington, March 1933</div><h2>When the banks closed</h2>
+<p class="lead">By March 4, restrictions had spread across the country. A shop needed change. A factory needed to pay wages. How could officials stop a run without keeping money out of reach?</p>
+<div class="split boards"><div><h3>Build a response</h3><p>Select any combination. Each choice solves a different problem.</p><div id="policies" class="options"></div><div id="trade" aria-live="polite"></div>
+<button id="reveal" class="btn" aria-expanded="false" aria-controls="dates">Compare with March 1933 ↓</button></div>
+<div class="document"><div class="row label"><span>Emergency Banking Act</span><span>March 9</span></div>
+<button class="scan" data-photo="act-1" aria-label="Enlarge the first page"><img src="assets/act-1.jpg" alt="First page of the Emergency Banking Act, March 9, 1933."><span>＋ Enlarge</span></button>
+<div class="flex" id="docs"><button aria-pressed="true">First page</button><button aria-pressed="false">Signed page</button></div>
+<p id="lawtext"></p><div data-pick="5"></div></div></div>
+<div id="dates" hidden><h3>What Washington did</h3><div id="match"></div><ol>
+<li><b>Mar 6</b><span>Roosevelt declared a nationwide bank holiday. Ordinary withdrawals stopped. Officials later allowed limited services, including funds for payrolls.</span></li>
+<li><b>Mar 9</b><span>Congress backed the emergency measures. The new law allowed officials to put troubled national banks under a caretaker and widened access to emergency currency.</span></li>
+<li><b>Mar 12</b><span>Roosevelt spoke on the radio. He needed listeners to trust the banks about to reopen.</span></li>
+<li><b>Mar 13–15</b><span>Licensed banks reopened in stages, starting in the twelve Federal Reserve Bank cities. Clearinghouse cities followed, then smaller places. Some banks stayed closed.</span></li>
+</ol><p>When banks reopened, people lined up to put money back. The speech, inspections and new currency came together. That makes the speech’s effect alone hard to measure. <button data-refs>Read the historical accounts</button></p></div>
+</div></section>
+<section id="radio" class="dark"><div class="wrap"><div class="eyebrow">07 &nbsp; / &nbsp; On the air &nbsp; · &nbsp; March 12, 1933</div><h2>A voice in the living room</h2><p class="lead">The night before banks began to reopen, Franklin D. Roosevelt spoke directly to depositors. Listen for how he made a promise sound credible.</p>
+<div class="split boards">
+<div><div class="wireless"><div class="grille"><span>★ &nbsp; F D R &nbsp; ★</span></div><div class="tune"><i></i><div><div class="dial"></div><b>AM &nbsp; · &nbsp; WASHINGTON D.C.</b></div><i></i></div>
+<audio id="audio" controls preload="auto" src="assets/afdr013.mp3" aria-label="Roosevelt's first fireside chat"></audio></div>
+<div id="caption"></div><div data-pick="6"></div></div>
+<div><h3>Listen for a clue</h3><p>Choose a passage to play one paragraph. Use the radio controls to hear the full broadcast.</p>
+<div id="tracks"></div><p id="reading" aria-live="polite"></p></div></div>
+<details id="trans"><summary>Read the full broadcast transcript</summary><p>Choose a time to listen from that paragraph. Cue times are approximate. Opening and closing announcements frame Roosevelt’s address.</p><div id="script"></div></details>
+</div></section>
+<section id="return"><div class="wrap"><div class="eyebrow">08 &nbsp; / &nbsp; The second decision</div><h2>Would you choose differently?</h2>
+<div class="split boards"><div><h3>January 1934</h3>
+<p>The Banking Act of June 1933 created the Federal Deposit Insurance Corporation. On January 1, 1934, its temporary plan began protecting up to <b>$2,500 per depositor</b> at an insured bank.</p>
+<p>Imagine the same line, the same rent bill and the same $500. This time, your bank participates and your whole deposit qualifies. What do you do?</p><div class="options" id="last"></div></div>
+<div class="paper slip"><div class="row label"><span>Decision record</span><span>No. 03193</span></div><div id="comparison"></div>
+<p id="end" aria-live="polite"></p><a href="#choice" class="under">← Revisit your first decision</a></div></div>
+<div class="closingRow"><div data-pick="7"></div><a class="btn" href="#epilogue">Read the epilogue <svg class="i"><use href="#arrow"/></svg></a></div>
+</div></section>
+<section id="epilogue" class="dark" hidden><div class="wrap">
+<div class="lastSpread">
+<div class="lastWords">
+<div class="eyebrow">Epilogue &nbsp; / &nbsp; Back at the bank</div>
+<h2>Who could afford <br>to <em>wait?</em></h2>
+<p class="lead" id="reflection"></p>
+<p>Getting to the bank early could protect one family. When a whole town rushed to do the same, even a bank with good loans could run out of cash. Selling those loans in a hurry could turn a shortage into a loss.</p>
+<p>Emergency loans gave banks time. Inspections gave savers a reason to trust the doors that reopened. Federal insurance gave them a reason to leave money inside.</p>
+</div>
+<figure class="lastPhoto"><button data-photo="union" class="scan" aria-label="Enlarge the photograph from the cover"><img src="assets/union.jpg" alt="People gather around the closed American Union Bank in New York."><span>＋ Enlarge</span></button>
+<figcaption>American Union Bank, New York &nbsp; · &nbsp; April 26, 1932</figcaption>
+<p>Look again at the people on the cover. Someone worried about losing a lifetime of savings and someone who needed cash for rent would have stood in the same line.</p></figure>
+</div>
+<div class="lastLine"><svg aria-hidden="true"><use href="#bank"/></svg><p>Insurance could protect your $500.<br>It couldn’t make Monday’s rent wait.</p></div>
+<div class="finalActions"><a class="under" href="#return">← Your verdict</a><button class="btn" data-src><svg class="i"><use href="#book"/></svg> Explore the sources</button><a class="under" href="#home">Return to cover</a><button class="under" id="again">↺ Start over</button></div>
+</div></section>
+</main>
+<nav id="pager" aria-label="Chapter navigation" hidden>
+<div class="wrap">
+<a id="previous" href="#home"><svg class="i" aria-hidden="true"><use href="#arrow"/></svg><span></span></a>
+<div id="position"><span id="count"></span><div id="ticks" aria-hidden="true"></div><button id="more" aria-label="Scroll down within this chapter" hidden>More ↓</button></div>
+<a id="forward" href="#choice"><span></span><svg class="i" aria-hidden="true"><use href="#arrow"/></svg></a>
+</div>
+</nav>
+<footer><div class="wrap row"><span>The Day the Banks Closed &nbsp; · &nbsp; GEC2110 Public History</span><a href="#home">Back to top ↑</a></div></footer>
+<dialog id="popup" aria-labelledby="modalTitle"><div class="row head"><h3 id="modalTitle"></h3><button id="close" aria-label="Close">×</button></div><div id="body"></div></dialog>
+</body></html>
